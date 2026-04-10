@@ -1,0 +1,20 @@
+/* Hide the main feed on the homepage */
+.scaffold-layout__main:has(.share-box-feed-entry__wrapper),
+.scaffold-layout__main:has([aria-label="Main Feed"]),
+#main > div:nth-child(4) {
+    display: none !important;
+}
+
+/* Ensure the Jobs page and Messaging page remain visible */
+/* LinkedIn uses different layout structures for these, 
+   so the broad rule above usually won't break them. */
+
+/* Optional: Add a friendly reminder where the feed used to be */
+.scaffold-layout__main::before {
+    content: "Focus Mode Active: Check your Jobs or Messages.";
+    display: block;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #0073b1;
+}
